@@ -1,0 +1,20 @@
+### Peticiones de ejemplo para la API de Chat
+
+# 1. Saludo básico
+# Envía un mensaje sencillo al agente.
+GET http://localhost:8080/api/chat?message=Hola
+Accept: application/json
+
+###
+
+# 2. Uso de Herramientas (Tool)
+# Pregunta la hora. El agente debería usar la función registrada 'getCurrentTime'.
+GET http://localhost:8080/api/chat?message=¿Qué hora es?
+Accept: application/json
+
+###
+
+# 3. Pregunta compleja
+# Pon a prueba el razonamiento del modelo local.
+GET http://localhost:8080/api/chat?message=Explícame qué es la computación cuántica en una frase
+Accept: application/json
